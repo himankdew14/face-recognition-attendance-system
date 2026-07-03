@@ -1,0 +1,29 @@
+# --- Personal / sensitive data (DO NOT COMMIT) ---
+images/
+data/*.jpg
+data/*.jpeg
+data/*.png
+*.npy
+face_encodings.pkl
+
+# --- Trained model (usually too large / person-specific) ---
+model.h5
+*.h5
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+*.egg-info/
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
